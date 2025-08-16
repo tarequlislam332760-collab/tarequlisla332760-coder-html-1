@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>from</title>
+    <style>
+        body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+}
+
+/* .form-container {
+  max-width: 800px;
+  background-color: #035f6b;
+  color: white;
+  padding: 30px;
+  margin: 40px auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  box-shadow: 0 20px;
+} */
+
+.form-container h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.row label {
+  min-width: 120px;
+}
+
+
+.row select {
+  padding: 5px;
+  border-radius: 5px;
+  border: none;
+  flex: 1;
+}
+
+.button-row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.button-row button {
+  padding: 10px 30px;
+  background-color: #03f74c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.button-row button:hover {
+  background-color: #e65100;
+}
+    </style>
+</head>
+<body>
+   <div class="form-container">
+    <h1>Application Form</h1>
+    <form>
+      <div class="row">
+        <label>First Name:</label>
+        <input type="text" />
+        <label>Last Name:</label>
+        <input type="text" />
+      </div>
+
+      <div class="row">
+        <label>Date of birth:</label>
+        <input type="date" />
+        <label>Age:</label>
+        <input type="number" />
+      </div>
+
+      <div class="row">
+        <label>Gender:</label>
+        <select>
+          <option>Male</option>
+          <option>Female</option>
+          <option>Other</option>
+        </select>
+        <label>Email Address:</label>
+        <input type="email" placeholder="Enter email address" />
+      </div>
+
+      
+
+      
+
+      <div class="row">
+        <label>Password:</label>
+        <input type="password" />
+        <label>Confirm Password:</label>
+        <input type="password" />
+      </div>
+
+      <div class="button-row">
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
